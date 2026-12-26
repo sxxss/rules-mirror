@@ -22,23 +22,10 @@ DOMAIN_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9._-]*[A-Za-z0-9])?$")
 
 # (output_name, geosite_sources, geoip_sources, loon_ip_no_resolve, min_expected_rules)
 TARGETS = [
-    ("Anthropic", ["anthropic"], [], True, 10),
-    (
-        "AI",
-        [
-            "openai",
-            "google-gemini",
-            "cursor",
-            "perplexity",
-            "xai",
-            "apple-intelligence",
-            "category-ai-!cn",
-        ],
-        [],
-        True,
-        150,
-    ),
+    ("AI", ["category-ai-!cn", "apple-intelligence"], [], True, 150),
     ("Telegram", ["telegram"], ["telegram"], True, 20),
+    ("Crypto", ["category-cryptocurrency"], [], True, 150),
+    ("Japan", ["dlsite", "pixiv", "niconico", "dmm", "tver"], [], True, 30),
     ("PayPal", ["paypal"], [], True, 100),
     ("Bilibili", ["bilibili"], [], True, 20),
     ("Steam", ["steam"], [], True, 20),
@@ -53,8 +40,6 @@ TARGETS = [
             "hbo",
             "twitch",
             "primevideo",
-            "dazn",
-            "bbc",
             "abema",
         ],
         [],

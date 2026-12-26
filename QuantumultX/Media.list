@@ -1,4 +1,4 @@
-# Media (495 rules; source: MetaCubeX/meta-rules-dat)
+# Media (459 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 112263.com
 host-suffix, 20thcenturystudios.com
 host-suffix, 20thcenturystudios.com.au
@@ -29,33 +29,14 @@ host-suffix, babble.com
 host-suffix, babyzone.com
 host-suffix, bamgrid.com
 host-suffix, bamtech.net
-host-suffix, bbc
-host-suffix, bbc-reporting-api.app
-host-suffix, bbc.co.uk
-host-suffix, bbc.com
-host-suffix, bbc.in
-host-suffix, bbc.mp-pxcdn.com
-host-suffix, bbc.net.uk
-host-suffix, bbcfmt.s.llnwi.net
-host-suffix, bbci.co.uk
-host-suffix, bbcmedia.co.uk
-host-suffix, bbcpersian.com
-host-suffix, bbcverticals.com
 host-suffix, beautyandthebeastmusical.co.uk
 host-suffix, beforeigners.com
-host-suffix, bidi.net.uk
 host-suffix, brightline.tv
 host-suffix, bucketeer.jp
 host-suffix, byspotify.com
 host-suffix, bytedapm.com
 host-suffix, callhulu.com
 host-suffix, cinemax.com
-host-suffix, dazn-api.com
-host-suffix, dazn.com
-host-suffix, dazndn.com
-host-suffix, daznfeeds.com
-host-suffix, daznplayer.com
-host-suffix, daznservices.com
 host-suffix, detpress.com
 host-suffix, dilcdn.com
 host-suffix, discomax.com
@@ -275,8 +256,6 @@ host-suffix, hulustream.com
 host-suffix, huluteam.com
 host-suffix, hulutv.com
 host-suffix, huluusa.com
-host-suffix, indazn.com
-host-suffix, indaznlab.com
 host-suffix, joinmaidez.com
 host-suffix, jtvnw.net
 host-suffix, lifeatspotify.com
@@ -420,9 +399,6 @@ host-suffix, wwwhuluplus.com
 host, abematv.akamaized.net
 host, adeventtracker.spotify.com
 host, adstudio-assets.scdn.co
-host, aod-pod-uk-live.akamaized.net
-host, as-dash-uk-live.akamaized.net
-host, as-hls-uk-live.akamaized.net
 host, audio-ak-spotify-com.akamaized.net
 host, audio4-ak-spotify-com.akamaized.net
 host, bloodhound.spotify.com
@@ -481,16 +457,4 @@ host, roovza.skadsdk.appsflyersdk.com
 host, spotify.map.fastly.net
 host, spotify.map.fastlylb.net
 host, static.siege-amazon.com
-host, ve-dash-uk-live.akamaized.net
-host, ve-uhd-push-uk-live.akamaized.net
 host, vod-abematv.akamaized.net
-host, vod-dash-uk-live.akamaized.net
-host, vod-dash-ww-live.akamaized.net
-host, vod-hls-uk-live.akamaized.net
-host, vod-sub-uk-live.akamaized.net
-host, vod-thumb-uk-live.akamaized.net
-host, vod-thumb-ww-live.akamaized.net
-host, vs-cmaf-push-uk-live.akamaized.net
-host, vs-cmaf-pushb-ww-live.akamaized.net
-host, vs-hls-push-uk-live.akamaized.net
-host, vs-hls-pushb-uk-live.akamaized.net
