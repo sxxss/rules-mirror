@@ -65,6 +65,7 @@ TARGETS = [
     ("Google", ["youtube", "google"], [], True, 500),
     ("Apple", ["apple"], [], True, 500),
     ("Microsoft", ["microsoft"], [], True, 200),
+    ("DLsite", ["dlsite"], [], True, 5),
     ("GFW", ["gfw"], [], True, 1000),
     ("CN", ["cn"], [], True, 50000),
     ("CN_Lite", ["geolocation-cn", "tld-cn"], [], True, 5000),
