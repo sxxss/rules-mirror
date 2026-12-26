@@ -1,0 +1,6 @@
+# Bahamut (5 rules; source: MetaCubeX/meta-rules-dat)
+host-suffix, bahamut.akamaized.net
+host-suffix, bahamut.com.tw
+host-suffix, gamer.com.tw
+host, gamer-cds.cdn.hinet.net
+host, gamer2-cds.cdn.hinet.net

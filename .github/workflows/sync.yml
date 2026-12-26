@@ -1,0 +1,56 @@
+name: Sync Public Rules
+
+on:
+  schedule:
+    # Daily at 20:00 UTC (04:00 CST)
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Convert upstream rules
+        run: python3 scripts/build.py
+
+      - name: Commit, push, and purge jsDelivr cache
+        id: publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if [ -n "$(git status --porcelain Loon QuantumultX)" ]; then
+            CHANGED=$(git status --porcelain Loon QuantumultX | awk '{print $2}')
+            git add Loon QuantumultX
+            git commit -m "chore: sync rules $(date -u +%Y-%m-%d)"
+            git push
+            echo "Purging jsDelivr CDN cache for updated files..."
+            for f in $CHANGED; do
+              curl -fsS --max-time 10 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${f}" >/dev/null || true
+            done
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No rule changes detected."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            LAST_TS=$(git log -1 --format=%ct)
+            NOW_TS=$(date +%s)
+            DAYS=$(( (NOW_TS - LAST_TS) / 86400 ))
+            echo "Days since last commit: ${DAYS}"
+            if [ "${DAYS}" -ge 14 ]; then
+              echo "::error::No rule updates for ${DAYS} days. Check upstream MetaCubeX/meta-rules-dat or repository schedule."
+              exit 1
+            fi
+          fi
