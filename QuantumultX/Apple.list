@@ -1,4 +1,4 @@
-# Apple (1667 rules; source: MetaCubeX/meta-rules-dat)
+# Apple (1668 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 100beatscheap.com
 host-suffix, 12diasdepresentesdeitunes.com
 host-suffix, 12diasderegalosdeitunes.cl
@@ -1496,6 +1496,7 @@ host, cstat.apple.com
 host, cstat.cdn-apple.com
 host, dd-cdn.origin-apple.com.akadns.net
 host, dejavu.apple.com
+host, device-config.pcms.apple.com
 host, devimages-cdn.apple.com
 host, devstreaming-cdn.apple.com
 host, discussionschinese.apple.com

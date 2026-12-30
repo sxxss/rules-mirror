@@ -1,10 +1,11 @@
-# Telegram (29 rules; source: MetaCubeX/meta-rules-dat)
+# Telegram (30 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, cdn-telegram.org
 host-suffix, comments.app
 host-suffix, contest.com
 host-suffix, fragment.com
 host-suffix, graph.org
 host-suffix, quiz.directory
+host-suffix, stel.com
 host-suffix, t.me
 host-suffix, tdesktop.com
 host-suffix, telega.one
