@@ -1,4 +1,4 @@
-# Crypto (248 rules; source: MetaCubeX/meta-rules-dat)
+# Crypto (249 rules; source: MetaCubeX/meta-rules-dat)
 DOMAIN-SUFFIX,1inch.io
 DOMAIN-SUFFIX,aave.com
 DOMAIN-SUFFIX,asproex.com
@@ -169,6 +169,7 @@ DOMAIN-SUFFIX,mexc.co
 DOMAIN-SUFFIX,mexc.com
 DOMAIN-SUFFIX,mexcsensors.com
 DOMAIN-SUFFIX,mytokenapi.com
+DOMAIN-SUFFIX,nano.org
 DOMAIN-SUFFIX,nexo.com
 DOMAIN-SUFFIX,nexo.io
 DOMAIN-SUFFIX,nftstatic.com

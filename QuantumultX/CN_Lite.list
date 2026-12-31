@@ -1,4 +1,4 @@
-# CN_Lite (8630 rules; source: MetaCubeX/meta-rules-dat)
+# CN_Lite (8659 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 0033.cn
 host-suffix, 00cdn.com
 host-suffix, 0123456789.com
@@ -667,6 +667,7 @@ host-suffix, aihst8.com
 host-suffix, aihuishou.com
 host-suffix, aiketour.com
 host-suffix, aiops.com
+host-suffix, aipage.cn
 host-suffix, aipage.com
 host-suffix, aipai.com
 host-suffix, aiqicha.cn
@@ -799,6 +800,12 @@ host-suffix, allday.work
 host-suffix, allflow.cn
 host-suffix, allhistory.com
 host-suffix, alloyteam.com
+host-suffix, allsaints.group
+host-suffix, allsaints.site
+host-suffix, allsaints.tv
+host-suffix, allsaintsapp.cn
+host-suffix, allsaintsm.com
+host-suffix, allsaintsmusic.com
 host-suffix, allwinnertech.com
 host-suffix, allyes.com
 host-suffix, alog.umeng.com
@@ -922,6 +929,11 @@ host-suffix, asklib.com
 host-suffix, asklink.com
 host-suffix, asktug.com
 host-suffix, asmlink.cn
+host-suffix, asofme.cn
+host-suffix, asofme.com
+host-suffix, asofone.cn
+host-suffix, asofone.com
+host-suffix, asofone.xyz
 host-suffix, aspect-upush.umeng.com
 host-suffix, assp.sohu.com
 host-suffix, astral-vector.com
@@ -1001,6 +1013,7 @@ host-suffix, baidufree.com
 host-suffix, baidupan.com
 host-suffix, baidupcs.com
 host-suffix, baidustatic.com
+host-suffix, baiduyijian.com
 host-suffix, baiduyuncdn.cn
 host-suffix, baiduyuncdn.com
 host-suffix, baiduyuncdn.net
@@ -1068,6 +1081,7 @@ host-suffix, bce-cdn.cn
 host-suffix, bce-cdn.com
 host-suffix, bce-cdn.net
 host-suffix, bcebos.com
+host-suffix, bcehost.com
 host-suffix, bcelive.com
 host-suffix, bcfmglobal.com
 host-suffix, bcvbw.com
@@ -1546,6 +1560,7 @@ host-suffix, cczq.com
 host-suffix, cczq.net
 host-suffix, cd120.com
 host-suffix, cd120.info
+host-suffix, cddyjy.com
 host-suffix, cdkeynogap.com
 host-suffix, cdn-go.cn
 host-suffix, cdn20.com
@@ -1724,6 +1739,7 @@ host-suffix, cg3da.com
 host-suffix, cgames.com
 host-suffix, cgbchina.com.cn
 host-suffix, cgigc.com.cn
+host-suffix, cgsan.com
 host-suffix, cgws.com
 host-suffix, cgyouxi.com
 host-suffix, ch.com
@@ -2070,6 +2086,7 @@ host-suffix, cmread.com
 host-suffix, cmvideo.cn
 host-suffix, cn
 host-suffix, cn-beijing.aliyuncs.com
+host-suffix, cn-beijing.maas.aliyuncs.com
 host-suffix, cn-chengdu.aliyuncs.com
 host-suffix, cn-guangzhou.aliyuncs.com
 host-suffix, cn-hangzhou.aliyuncs.com
@@ -2334,6 +2351,7 @@ host-suffix, cyctapp.com
 host-suffix, cydiabc.top
 host-suffix, cyol.com
 host-suffix, cyol.net
+host-suffix, cysuo.com
 host-suffix, cyts.com
 host-suffix, cytxl.com.cn
 host-suffix, cyzone.cn
@@ -2374,6 +2392,7 @@ host-suffix, daogou.ai
 host-suffix, daojia.com
 host-suffix, daotudashi.com
 host-suffix, daovoice.io
+host-suffix, dashscope.aliyuncs.com
 host-suffix, data.mistat.india.xiaomi.com
 host-suffix, data.mistat.intl.xiaomi.com
 host-suffix, data.mistat.rus.xiaomi.com
@@ -2625,6 +2644,7 @@ host-suffix, douban.fm
 host-suffix, doubanio.com
 host-suffix, doubao-dev.com
 host-suffix, doubao.com
+host-suffix, doubao.link
 host-suffix, doubaoapps.com
 host-suffix, doubaocdn.com
 host-suffix, doubo03.com
@@ -4513,6 +4533,7 @@ host-suffix, kcbebank.com
 host-suffix, kcdnvip.com
 host-suffix, kcttpa.com
 host-suffix, kd100.com
+host-suffix, kdgalaxy.com
 host-suffix, kdocs.cn
 host-suffix, kdslife.com
 host-suffix, ke.com
@@ -5216,6 +5237,7 @@ host-suffix, mingxuan.store
 host-suffix, mingyuanfund.com
 host-suffix, mingyuanyun.com
 host-suffix, minhangshi.com
+host-suffix, minimax.cn
 host-suffix, minimaxi.com
 host-suffix, minitiao.com
 host-suffix, mioffice.cn
@@ -5268,6 +5290,7 @@ host-suffix, modelarts-infer.com
 host-suffix, modelarts-maas.cn
 host-suffix, modelarts-maas.com
 host-suffix, modelers.cn
+host-suffix, modelscope.cn
 host-suffix, modernjs.cn
 host-suffix, modex.com.cn
 host-suffix, moedu.com
@@ -5925,6 +5948,7 @@ host-suffix, qiantucdn.com
 host-suffix, qianuni.com
 host-suffix, qianwen.com
 host-suffix, qianwenai.com
+host-suffix, qianwenaiapi.com
 host-suffix, qianxin.com
 host-suffix, qianxincdn.com
 host-suffix, qianxuecloud.com
@@ -6381,6 +6405,7 @@ host-suffix, shzq.com
 host-suffix, si12333.cn
 host-suffix, sichuanair.com
 host-suffix, sifou.com
+host-suffix, siliconflow.cn
 host-suffix, simei8.com
 host-suffix, simuwang.com
 host-suffix, sina
@@ -6814,6 +6839,7 @@ host-suffix, tencentcloud.com
 host-suffix, tencentcloudapi.com
 host-suffix, tencentcloudclub.com
 host-suffix, tencentcloudcr.com
+host-suffix, tencentcloudmaas.com
 host-suffix, tencentcloudmarket.com
 host-suffix, tencentcloudns.com
 host-suffix, tencentcloudsec.com
@@ -6832,6 +6858,7 @@ host-suffix, tencenteiam.com
 host-suffix, tencentelasticsearch.com
 host-suffix, tencentid.com
 host-suffix, tencentidentity.com
+host-suffix, tencentmaas.com
 host-suffix, tencentmiying.com
 host-suffix, tencentmusic.com
 host-suffix, tencentproxy.com
@@ -8124,6 +8151,7 @@ host-suffix, yinhang123.net
 host-suffix, yinxiang.com
 host-suffix, yinyuetai.com
 host-suffix, yinzhaowang.com
+host-suffix, yiqiaigc.com
 host-suffix, yiqianbao.com
 host-suffix, yiqifa.com
 host-suffix, yiqifa.org
@@ -8498,6 +8526,7 @@ host-suffix, zjol.com.cn
 host-suffix, zjshulong.com
 host-suffix, zjstv.com
 host-suffix, zjxhedu.com
+host-suffix, zjxingyun.xin
 host-suffix, zjytxd.cn
 host-suffix, zjytxp.cn
 host-suffix, zjzs.net

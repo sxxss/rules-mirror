@@ -1,4 +1,4 @@
-# Crypto (248 rules; source: MetaCubeX/meta-rules-dat)
+# Crypto (249 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 1inch.io
 host-suffix, aave.com
 host-suffix, asproex.com
@@ -169,6 +169,7 @@ host-suffix, mexc.co
 host-suffix, mexc.com
 host-suffix, mexcsensors.com
 host-suffix, mytokenapi.com
+host-suffix, nano.org
 host-suffix, nexo.com
 host-suffix, nexo.io
 host-suffix, nftstatic.com

@@ -1,4 +1,4 @@
-# Microsoft (713 rules; source: MetaCubeX/meta-rules-dat)
+# Microsoft (714 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 1drv.com
 host-suffix, 1drv.ms
 host-suffix, 21vbc.com
@@ -15,6 +15,7 @@ host-suffix, api-extractor.com
 host-suffix, apihub-internal.cn
 host-suffix, apisof.net
 host-suffix, appcenter.ms
+host-suffix, applicationinsights.azure.com
 host-suffix, applicationinsights.io
 host-suffix, applicationinsights.net
 host-suffix, appserviceenvironment.cn
@@ -88,6 +89,7 @@ host-suffix, azurecosmosdb.info
 host-suffix, azurecosmosdb.net
 host-suffix, azurecr-test.cn
 host-suffix, azurecr.cn
+host-suffix, azurecr.io
 host-suffix, azuredatabricks.net
 host-suffix, azuredevopslaunch.com
 host-suffix, azuredigitaltwin.com
@@ -247,9 +249,9 @@ host-suffix, ie11.com
 host-suffix, ie8.co
 host-suffix, ie9.com
 host-suffix, imaginecup.pl
-host-suffix, in.applicationinsights.azure.com
 host-suffix, ingads.com
 host-suffix, insiderdevtour.com
+host-suffix, int-azure-api.net
 host-suffix, internetexplorer.co
 host-suffix, internetexplorer.com
 host-suffix, intunewiki.com
@@ -601,6 +603,7 @@ host-suffix, wbd.ms
 host-suffix, what-fan.net
 host-suffix, windows
 host-suffix, windows-int.net
+host-suffix, windows-ppe.net
 host-suffix, windows.com
 host-suffix, windows.net
 host-suffix, windows.nl
@@ -653,7 +656,6 @@ host, collaborateppe.download.prss.microsoft.com
 host, copilot-telemetry-service.githubusercontent.com
 host, copilot-telemetry.githubusercontent.com
 host, ctldl.windowsupdate.com
-host, dc.applicationinsights.azure.com
 host, dc.services.visualstudio.com
 host, developer.microsoft.com
 host, download.microsoft.com
@@ -674,7 +676,6 @@ host, itacademy.download.prss.microsoft.com
 host, itacademyuat.download.prss.microsoft.com
 host, lex.download.prss.microsoft.com
 host, lexuat.download.prss.microsoft.com
-host, live.applicationinsights.azure.com
 host, mbs.download.prss.microsoft.com
 host, mpnbenefits.download.prss.microsoft.com
 host, mpnbenefitsrtl.download.prss.microsoft.com

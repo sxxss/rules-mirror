@@ -1,4 +1,4 @@
-# Google (964 rules; source: MetaCubeX/meta-rules-dat)
+# Google (965 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 0emm.com
 host-suffix, 1e100.net
 host-suffix, 1ucrs.com
@@ -251,6 +251,7 @@ host-suffix, google-analytics.com
 host-suffix, google-syndication.com
 host-suffix, google.ad
 host-suffix, google.ae
+host-suffix, google.ai
 host-suffix, google.al
 host-suffix, google.am
 host-suffix, google.as
