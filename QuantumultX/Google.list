@@ -1,4 +1,4 @@
-# Google (965 rules; source: MetaCubeX/meta-rules-dat)
+# Google (967 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 0emm.com
 host-suffix, 1e100.net
 host-suffix, 1ucrs.com
@@ -12,6 +12,7 @@ host-suffix, admeld.com
 host-suffix, admob-cn.com
 host-suffix, admob.com
 host-suffix, ads.youtube.com
+host-suffix, adsbygoogle.com
 host-suffix, adsense.com
 host-suffix, adsensecustomsearchads.com
 host-suffix, adsenseformobileapps.com
@@ -475,6 +476,7 @@ host-suffix, googleearth.com
 host-suffix, googlefiber.com
 host-suffix, googlefiber.net
 host-suffix, googlefinland.com
+host-suffix, googlegroups.com
 host-suffix, googlemail.com
 host-suffix, googlemaps.com
 host-suffix, googleoptimize-cn.com

@@ -1,4 +1,4 @@
-# CN_Lite (8659 rules; source: MetaCubeX/meta-rules-dat)
+# CN_Lite (8663 rules; source: MetaCubeX/meta-rules-dat)
 host-suffix, 0033.cn
 host-suffix, 00cdn.com
 host-suffix, 0123456789.com
@@ -1512,6 +1512,7 @@ host-suffix, cardbaobao.com
 host-suffix, carnoc.com
 host-suffix, cas.cn
 host-suffix, casarte.com
+host-suffix, cass.cn
 host-suffix, cb.baidu.com
 host-suffix, cbern.com.cn
 host-suffix, cbinews.com
@@ -2841,6 +2842,7 @@ host-suffix, eefcdn.com
 host-suffix, eefocus.com
 host-suffix, eeo.com.cn
 host-suffix, eeyy.com
+host-suffix, effirst.com
 host-suffix, eflycloud.com
 host-suffix, efunds.com.cn
 host-suffix, egsea.com
@@ -5510,6 +5512,7 @@ host-suffix, nfpeople.com
 host-suffix, nga.cn
 host-suffix, ngabbs.com
 host-suffix, ngacn.cc
+host-suffix, ngarihealth.com
 host-suffix, nia-teams.com
 host-suffix, nic.xin
 host-suffix, nicaifu.com
@@ -5665,6 +5668,7 @@ host-suffix, originalimg.com
 host-suffix, originalstatic.com
 host-suffix, originalvod.com
 host-suffix, osbdf.com
+host-suffix, oschina.cn
 host-suffix, oschina.net
 host-suffix, oshwhub.com
 host-suffix, oss-cn-beijing.aliyuncs.com
